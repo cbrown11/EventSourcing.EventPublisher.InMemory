@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/tests/EventSourcing.EventPublisher.InMemory/bin
+/tests/EventSourcing.EventPublisher.InMemory/obj
+/src/EventSourcing.EventPublisher.InMemory/bin
+/src/EventSourcing.EventPublisher.InMemory/obj
